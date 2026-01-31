@@ -1,0 +1,7 @@
+Shipment_ID,Supplier,Shipment_Date,Delivery_Date,Expected_Lead_Time,Lead_Time,Late_Delivery
+S001,Supplier A,2025-01-01,2025-01-06,5,5,False
+S002,Supplier B,2025-01-02,2025-01-10,5,8,True
+S003,Supplier A,2025-01-03,2025-01-07,5,4,False
+S004,Supplier C,2025-01-04,2025-01-05,3,1,False
+S005,Supplier B,2025-01-05,2025-01-12,5,7,True
+S006,Supplier C,2025-01-06,2025-01-08,3,2,False
